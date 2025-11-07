@@ -1,0 +1,53 @@
+/*===== UBICATION =====*/
+.ubication{
+    width: 100%;
+    height: 1800px;
+    background: url('../assets/bg__blue.jpg') center / cover no-repeat;
+    position: relative;
+    top: 880px;
+    z-index: 40;
+}
+
+
+/*-- UBICATION CONTAINER --*/
+.ubication__container{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, transparent, transparent, transparent, transparent, #3e4b68c7);
+}
+
+
+/*-- UBICATION TITTLE CONTENT --*/
+.ubication__tittle-container{
+    width: 90%;
+    height: 70px;
+    position: relative;
+    top: 90px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    z-index: 50;
+}
+
+.ubication__tittle{
+    width: 270px;
+    height: 55px;
+    filter: drop-shadow(0 0 8px rgba(0, 217, 255, 0.644));
+}
+
+
+
+/*-- UBICATION CARDS CONTAINER --*/
+.ubication__cards-container{
+    width: 85%;
+    height: auto;
+    padding: 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    position: relative;
+    z-index: 10;
+    top: 100px;
+    gap: 90px;
+}

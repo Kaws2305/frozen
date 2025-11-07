@@ -1,0 +1,76 @@
+/*===== CARDS =====*/
+.cards{
+    width: 325px;
+    height: 650px;
+    background: rgba(2, 45, 58, 0.333);
+    backdrop-filter: blur(3px);
+    border-radius: 20px;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 7px 7px 10px #0007;
+    font-family: system-ui;
+    position: relative;
+    animation: showleft  linear both;
+    animation-timeline: view();
+    animation-range: entry 1% cover 30%;
+    text-align: center;
+
+}
+
+/*-- CARD TITTLE CONTENT --*/
+.card__tittle-container{
+    padding: 50px 0 0 0;
+}
+
+.card__tittle{
+    font-size: 30px;
+    color: #fff;
+}
+
+
+/*-- CARD IMAGE CONTENT --*/
+.card__image-container{
+    width: 85%;
+    height: 180px;
+    margin: 20px 0;
+}
+
+.card__image{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    border: 2px solid #fff;
+}
+
+
+/*-- CARD TEXT CONTENT --*/
+.card__text{
+    width: 90%;
+    margin: auto;
+    font-size: 23px;
+    padding: 10px 0;
+    color: #fceadc;
+}
+
+
+
+/*-- CARD BUTTON CONTENT --*/
+.card__button-container{
+    padding-top:30px;
+}
+
+
+.card__button{
+    text-decoration: none;
+    color: #c09530;
+    background: #fceadc;
+    padding: 10px 15px;
+    border-radius: 90px;
+    font-family: system-ui;
+    font-size: 21px;
+    font-weight: 600;
+    box-shadow: 5px 7px 8px #0007;
+}

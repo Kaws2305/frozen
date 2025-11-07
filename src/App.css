@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*===== APP ======*/
+.app{
+    width: 100%;
+    height: auto;
+    background: linear-gradient(#9ef4ff, #e0fbff);
+}
